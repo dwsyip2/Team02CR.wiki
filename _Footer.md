@@ -1,1 +1,1 @@
-Team02 CarshoRusho<sup>HD</sup>
+Team02 <b>CarshoRusho</b><sup>HD</sup>
