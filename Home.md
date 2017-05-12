@@ -1,7 +1,7 @@
 ![](images/car.png)
 Team02 CarshoRusho Wiki.
 # 1. Team and Title Details
-[[ images/car.png ]]
+
 ***
 
 # 2. Overview of the Gameplay
