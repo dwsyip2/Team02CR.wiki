@@ -63,7 +63,6 @@ Carsho Rusho consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound effects
 # 8. Project Execution/Implementation
 <table  bgcolor = "#b9dcf7">
 <tr>
-<tr>
 <td><b> Sprint 1 </b></td>
 <td> <p> Multiple page: main menu, game page, high score. </p>
 <p> Movement variation.</p>
