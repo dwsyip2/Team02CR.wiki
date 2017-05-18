@@ -65,9 +65,9 @@ Carsho Rusho consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound effects
 <tr>
 <tr>
 <td><b> Sprint 1 </b></td>
-<td> 1. Multiple page: main menu, game page, high score.
-2. Movement variation.
-3. Fix game crash and loop speed. </td>
+<td> <p> Multiple page: main menu, game page, high score. </p>
+<p> Movement variation.</p>
+<p> Fix game crash and loop speed.</p> </td>
 </tr>
 <tr>
 <td><b> Sprint 2 </b></td>
@@ -82,5 +82,5 @@ Carsho Rusho consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound effects
 3. Pick up bonus score. </td>
 </tr>
 </table>
-***
+
 
