@@ -3,7 +3,7 @@
 
 Team02 CarshoRusho Wiki.
 # 1. Team and Title Details
-
+Team02 Carsho Rusho Wiki.
 ***
 
 # 2. Overview of the Gameplay
