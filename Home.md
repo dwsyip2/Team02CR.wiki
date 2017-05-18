@@ -70,15 +70,15 @@ Carsho Rusho consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound effects
 </tr>
 <tr>
 <td><b> Sprint 2 </b></td>
-<td>1. Multiple level.
-2. Vehicle selection.
-3. Add power-ups - life, turbo, slow, invisible, store power-ups. </td>
+<td><p>  Multiple level.</p> 
+<p>  Vehicle selection.</p> 
+<p> Add power-ups - life, turbo, slow, invisible, store power-ups. </p> 
 </tr>
 <tr>
 <td><b> Sprint 3 </b></td>
-<td> 1. Improve UI & Animation.
-2. Add sound & music.
-3. Pick up bonus score. </td>
+<td> <p>  Improve UI & Animation.</p> 
+<p>  Add sound & music.</p> 
+<p>  Pick up bonus score.</p></td>
 </tr>
 </table>
 
