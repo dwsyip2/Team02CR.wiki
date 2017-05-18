@@ -61,19 +61,26 @@ Carsho Rusho consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound effects
 ***
 
 # 8. Project Execution/Implementation
-<b>Sprint 1</b>
-1. Multiple page: main menu, game page, high score.
+<table  bgcolor = "#b9dcf7">
+<tr>
+<tr>
+<td><b> Sprint 1 </b></td>
+<td> 1. Multiple page: main menu, game page, high score.
 2. Movement variation.
-3. Fix game crash and loop speed.
-<br>
-<b>Sprint 2</b>
-1. Multiple level.
+3. Fix game crash and loop speed. </td>
+</tr>
+<tr>
+<td><b> Sprint 2 </b></td>
+<td>1. Multiple level.
 2. Vehicle selection.
-3. Add power-ups - life, turbo, slow, invisible, store power-ups.
-<br>
-<b>Sprint 3</b>
-1. Improve UI & Animation.
+3. Add power-ups - life, turbo, slow, invisible, store power-ups. </td>
+</tr>
+<tr>
+<td><b> Sprint 3 </b></td>
+<td> 1. Improve UI & Animation.
 2. Add sound & music.
-3. Pick up bonus score.
+3. Pick up bonus score. </td>
+</tr>
+</table>
 ***
 
